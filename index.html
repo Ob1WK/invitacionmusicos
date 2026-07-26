@@ -614,9 +614,6 @@
         const display = role.charAt(0).toUpperCase() + role.slice(1).toLowerCase();
         document.getElementById('roleText').textContent = display;
         document.title = `Invitación para ${display} — Boda de Gaby & Nachi`;
-
-        const msg = encodeURIComponent(`¡Hola! 🎶 Soy ${display} y quiero confirmar que me sumo a tocar en la boda de Gaby y Nachi 🎸`);
-        document.getElementById('rsvpBtn').href = `https://wa.me/5491100000000?text=${msg}`;
       }
     })();
 
